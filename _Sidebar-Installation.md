@@ -8,4 +8,4 @@
 
 [Commands](https://github.com/Dickurt/vscode-php-formatter/wiki/Extension-Commands)
 
-[Troubleshooting](https://github.com/Dickurt/vscode-php-formatter/wiki/Known-Issues)
+[Troubleshooting](https://github.com/Dickurt/vscode-php-formatter/wiki/Troubleshooting)
