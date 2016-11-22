@@ -10,7 +10,7 @@ Make sure to install all the [prerequisites](https://github.com/Dickurt/vscode-p
 
    Add `"phpformatter.composer": true` to your VSCode user settings.
 
-   ![VSCode user settings result with Composer](images/install-composer.jpg?raw=true "VSCode user settings result with Composer")
+   ![VSCode user settings result with Composer](https://github.com/Dickurt/vscode-php-formatter/blob/master/images/install-composer.jpg?raw=true "VSCode user settings result with Composer")
 
    ---
 
@@ -20,12 +20,11 @@ Make sure to install all the [prerequisites](https://github.com/Dickurt/vscode-p
 
    Point the `phpformatter.pharPath` setting to where you put the php-cs-fixer file.
 
-   ![VSCode user settings result with Manual](images/install-manual.jpg?raw=true "VSCode user settings result with Manual")
+   ![VSCode user settings result with Manual](https://github.com/Dickurt/vscode-php-formatter/blob/master/images/install-manual.jpg?raw=true "VSCode user settings result with Manual")
 
    *Not working?* Make sure the `phpformatter.composer` setting is set to `false`, which it is by default.
 
    ---
 
 2. To format a file with a custom keybinding or action, see [Extension Commands](#commands).
-~~To format a file on save, add this to your [user settings](https://code.visualstudio.com/Docs/customization/userandworkspace): `"phpformatter.onSave" = true`~~ Awaiting VSCode feature to support this functionality.
-3. You're done! You might need to restart Visual Studio Code, however.
+3. Done! Restart all instances of Visual Studio Code.
