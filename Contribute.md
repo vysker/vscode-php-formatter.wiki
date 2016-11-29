@@ -7,4 +7,4 @@ Want to add a feature or fix an error? You've come to the right place!
 3. Run `npm install`
 4. Run `npm postinstall`
 5. Run `npm run-script build` to build your code, or run `npm run-script watch` to automatically build when a file changes.
-6. Done!
+6. **Done!**
