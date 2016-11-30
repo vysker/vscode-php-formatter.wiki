@@ -9,3 +9,5 @@
 [Commands](https://github.com/Dickurt/vscode-php-formatter/wiki/Commands)
 
 [Troubleshooting](https://github.com/Dickurt/vscode-php-formatter/wiki/Troubleshooting)
+
+[Release Notes](https://github.com/Dickurt/vscode-php-formatter/wiki/Release-Notes)
